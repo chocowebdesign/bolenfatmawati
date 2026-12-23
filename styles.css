@@ -1890,10 +1890,6 @@ ol {
 }
 
 @media (max-width: 580px) {
-  .brand__sub {
-    display: none;
-  }
-
   .hero-actions {
     flex-direction: column;
     align-items: stretch;
