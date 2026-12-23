@@ -1890,6 +1890,16 @@ ol {
 }
 
 @media (max-width: 580px) {
+  .brand__text {
+    min-height: 48px;
+    justify-content: center;
+  }
+
+  .brand__name,
+  .brand__sub {
+    line-height: 1.2;
+  }
+
   .hero-actions {
     flex-direction: column;
     align-items: stretch;
