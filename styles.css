@@ -1893,6 +1893,8 @@ ol {
   .brand__text {
     min-height: 48px;
     justify-content: center;
+    align-items: flex-start;
+    text-align: left;
   }
 
   .brand__name,
